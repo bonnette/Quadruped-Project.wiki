@@ -17,3 +17,7 @@ I glued all of the components in with hot glue.
 ![Client Photo](https://github.com/bonnette/Quad_Ped_Project/blob/master/photos/IMG_0944.jpg)
 The extra connector floating in mid air above the electronics, is used to disconnect the power from the
 I2C servo driver so that I can program the ESP32.
+
+Other modifications of the 3D printed items are the addition of servo horn capture squares and a cutout for the mini USB port on the ESP32.
+
+![Client Photo](https://github.com/bonnette/Quad_Ped_Project/blob/master/photos/IMG_0946.jpg)
