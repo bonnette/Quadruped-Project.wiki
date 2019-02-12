@@ -2,7 +2,7 @@
 
 ![Client Photo](https://github.com/bonnette/Quad_Ped_Project/blob/master/photos/IMG_0948.jpg)<br/>
 
-The project is a Bluetooth connected iPhone controlling an ESP32 12 DOF QuadraPed robot.
+The project is a Bluetooth connected iPhone controlling an ESP32 12 DOF Quadruped robot.
 
 Arduino (ESP32) code is modified from https://www.thingiverse.com/thing:3119066 "12 DOF Quad Robot"
 
