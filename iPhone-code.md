@@ -4,8 +4,8 @@ https://techsviewer.com/install-macos-mojave-vmware-windows/
 
 This is a screen shot of the iPhone in a connected state with the ESP32.
  
-![Client Photo](https://github.com/bonnette/Quad_Ped_Project/blob/master/photos/iOS_con.png)<br/>
+![Client Photo](https://github.com/bonnette/Quadruped-Project/blob/master/photos/iOS_con.png)<br/>
 
 And this is a screen shot of the iPhone in a disconnected state
 
-![Client Photo](https://github.com/bonnette/Quad_Ped_Project/blob/master/photos/iOS_not_con.png)<br/>
+![Client Photo](https://github.com/bonnette/Quadruped-Project/blob/master/photos/iOS_not_con.png)<br/>
